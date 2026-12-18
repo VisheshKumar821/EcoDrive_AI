@@ -8,7 +8,7 @@ import sys
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 
-from ml.inference import predict_emissions
+from simulatorfldr.ml.inference import predict_emissions
 
 app = FastAPI(title="EcoDrive AI")
 

@@ -6,7 +6,7 @@ import pandas as pd
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from features import TELEMETRY_FIELDS
+from simulatorfldr.simulator.features import TELEMETRY_FIELDS
 
 
 class VehicleSimulator:

@@ -1,7 +1,7 @@
 
 import pandas as pd
 from pathlib import Path
-from inference import predict_emissions
+from simulatorfldr.ml.inference import predict_emissions
 
 data_folder = Path("simulator/data")
 
