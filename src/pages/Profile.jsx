@@ -11,6 +11,7 @@ function Profile({
 }) {
   return (
     <div className="app">
+      <div className="profile-container">
       <h2 style={{ color: "#5C3520" }}>
         My Profile
       </h2>
@@ -52,6 +53,8 @@ function Profile({
           </>
         )}
       </section>
+      
+    
 
       <section
         className="vehicle"
@@ -62,13 +65,14 @@ function Profile({
         </h3>
 
         <div className="analytics-card"
-        style={{backgroundcolor:"#d7face"}}>
+        style={{backgroundColor:"#d7face"}}>
           <h4 style={{ color: "#4e2304" }}>
             {vehicleName || "My Vehicle"}
           </h4>
           <p>Connected Vehicle</p>
         </div>
       </section>
+    </div>
     </div>
   );
 }

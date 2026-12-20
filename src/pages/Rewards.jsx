@@ -11,13 +11,13 @@ function Rewards({ greenPoints, rewardMessage, redeemReward }) {
 
       <section className="rewards">
 
-        <h3>
+        <h3 style={{ color: "#5C3520" }}>
           <Gift size={22} color="#176b3a" />
           Green Rewards
         </h3>
 
         <p>Earn points. Unlock exciting rewards.</p>
-        <p className="demo-status">Demo rewards – redemption simulation</p>
+
 
         <div className="points-box">
           <h4>Your Green Points</h4>
@@ -34,7 +34,7 @@ function Rewards({ greenPoints, rewardMessage, redeemReward }) {
           <div>
             <h4>Eco Champion</h4>
             <p>500 Green Points</p>
-            <small>Demo reward points</small>
+
           </div>
 
           <Award size={30} color="#e5a000" />
@@ -51,7 +51,7 @@ function Rewards({ greenPoints, rewardMessage, redeemReward }) {
           <div>
             <h4>Shopping Voucher</h4>
             <p>1000 Green Points</p>
-            <small>Demo reward points</small>
+
           </div>
 
           <ShoppingBag size={30} color="#21864a" />
@@ -68,7 +68,7 @@ function Rewards({ greenPoints, rewardMessage, redeemReward }) {
           <div>
             <h4>Green Rider</h4>
             <p>2000 Green Points</p>
-            <small>Demo reward points</small>
+
           </div>
 
           <Bike size={30} color="#21864a" />

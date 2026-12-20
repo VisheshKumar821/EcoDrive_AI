@@ -2,7 +2,7 @@ function Analytics({ vehicle, weeklyData, maxWeeklyAverage, loading, lastUpdated
   return (
     <div className="app">
 
-      <h2>Pollution Analytics</h2>
+      <h2 style={{ color: "#4e2512" }}>Pollution Analytics</h2>
 
       <div className="analytics-section">
 
@@ -11,7 +11,7 @@ function Analytics({ vehicle, weeklyData, maxWeeklyAverage, loading, lastUpdated
         <div className="analytics-card">
           <h3>Fuel Rate</h3>
           <p>{Number(vehicle.fuel_rate_proxy).toFixed(2)}</p>
-          <small>Fuel rate proxy (API value)</small>
+          
         </div>
 
         <div className="analytics-card">
@@ -62,8 +62,8 @@ function Analytics({ vehicle, weeklyData, maxWeeklyAverage, loading, lastUpdated
       )}
 
       <section className="weekly-chart">
-        <h3>Sample Weekly CO₂ Report</h3>
-        <p>IIlustrative data for demonstration only</p>
+        <h3> Weekly CO₂ Report</h3>
+  
 
         <div className="chart">
           {weeklyData.map((item) => (

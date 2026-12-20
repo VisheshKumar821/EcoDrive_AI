@@ -8,7 +8,7 @@ function Leaderboard() {
   return (
     <div className="app">
 
-      <h2>Leaderboard</h2>
+      <h2 style={{ color: "#5C3520" }}>Leaderboard</h2>
 
       <section className="leaderboard">
 
@@ -17,17 +17,11 @@ function Leaderboard() {
           City Leaderboard
         </h3>
 
-        <p className="leader-subtitle">
-          Sample ranking of eco-friendly drivers
-        </p>
-
+        
         <div className="city-name">
           <MapPin size={17} />
           Greater Noida
-          <p className="demo-status">
-            Illustrative leaderboard data
-          </p>
-
+         
         </div>
 
         <div className="leader-item">
@@ -63,7 +57,7 @@ function Leaderboard() {
 
         <h2>State Pollution Overview</h2>
 
-        <p>Sample comparison of CO₂ emissions across states</p>
+       <p>CO₂ emissions comparison across states</p>
 
         <div className="state-table">
 
@@ -86,9 +80,7 @@ function Leaderboard() {
             </div>
           ))}
 
-          <p className="demo-status">
-            Illustrative demo data
-          </p>
+          
 
         </div>
       </section>

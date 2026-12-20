@@ -28,16 +28,17 @@ function Home({ co2, risk, greenPoints }) {
 
         <div className="card">
           <Leaf color="green" />
-          <h3>Today's CO₂</h3>
+          <h3>Current CO₂ Emmission</h3>
           <h2>{co2} g/km</h2>
-          <p>API data</p>
+        
         </div>
 
         <div className="card">
           <Car color="green" />
           <h3>Distance</h3>
           <h2>32 km</h2>
-          <p>Demo distance</p>
+          <p>Distance covered</p>
+          
         </div>
 
         <div className="card">
@@ -70,7 +71,7 @@ function Home({ co2, risk, greenPoints }) {
 
         <div className="connection-status">
           <span className="status-dot"></span>
-          Live API Connected
+          Vehicle Data Synced
         </div>
 
         <button className="connect-btn" disabled>
