@@ -1,0 +1,6 @@
+secret.env
+.env
+.venv/
+__pycache__/
+lambda_build/
+lambda_package.zip
